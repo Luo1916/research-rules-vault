@@ -1,0 +1,23 @@
+# Data files
+*.dta
+*.csv
+*.xlsx
+*.rds
+*.raw
+*.sav
+
+# Logs & temp files
+*.log
+*.smcl
+*.gph
+*.tmp
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
